@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/DmitrySenpai/DmitrySenpai/refs/heads/main/file_00000000e81c8210b24f616f804a7c7e.png" alt="DmitrySenpai のアニメ風プロフィールイラスト" width="100%" />
+<img src="https://raw.githubusercontent.com/DmitrySenpai/DmitrySenpai/refs/heads/main/サンクトペテルブルクの黄昏書斎.png" alt="DmitrySenpai のアニメ風プロフィールイラスト" width="100%" />
 
 # 🇯🇵 DmitrySenpai
 
